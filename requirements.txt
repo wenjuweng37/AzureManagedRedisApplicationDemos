@@ -15,4 +15,4 @@ redis-entraid
 pyodbc
 numpy
 yfinance
-pandas
+scikit-learn
