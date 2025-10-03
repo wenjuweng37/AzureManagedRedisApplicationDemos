@@ -1,18 +1,26 @@
-pandas>=1.5.3
-requests
-openai
-python-dotenv
-autogen-agentchat
-autogen-ext[openai,azure]
-azure-ai-projects 
-azure-identity 
-tiktoken 
-fastapi
-uvicorn
-matplotlib
+# Core Redis & Azure Authentication
 redis
 redis-entraid
-pyodbc
+azure-identity
+python-dotenv
+
+# AI & Machine Learning
+openai
 numpy
-yfinance
 scikit-learn
+
+# Data Analysis & Visualization  
+pandas>=1.5.3
+requests
+yfinance
+matplotlib
+
+# Database Connectivity
+pyodbc
+
+# Additional AI Features (optional)
+tiktoken
+
+# Web Framework (if needed for future features)
+fastapi
+uvicorn
